@@ -1,0 +1,2 @@
+try{var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});document.querySelectorAll('.rv').forEach(function(n){io.observe(n)})}catch(e){document.querySelectorAll('.rv').forEach(function(n){n.classList.add('in')})}
+var at=document.querySelector(".nav2 [aria-current]");if(at)at.parentNode.scrollLeft=at.offsetLeft-16;

@@ -103,3 +103,7 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--vio);outline-offse
 .outros{display:grid;gap:14px;margin-top:30px}@media(min-width:700px){.outros{grid-template-columns:1fr 1fr}}.outros a{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--ln);border-radius:22px;padding:20px;color:var(--ink);text-decoration:none}.outros svg{width:44px;height:44px;flex:none}.outros b{display:block;font-size:18px}.outros span span{color:var(--mut);font-size:15px}
 footer a{color:inherit}
 html{scroll-behavior:smooth}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* ocupa a tela inteira, do celular ao monitor grande */
+.w,nav,.hero,.fin,.cena{max-width:none}@media(min-width:1000px){:root{--gx:clamp(24px,4.500vw,84px);--gy:clamp(24px,4.500vw,84px)}nav{padding:0 12px}.hero,.fin{margin-left:12px;margin-right:12px}.hero .hg,.hero>.w{padding-left:calc(var(--gx) - 12px);padding-right:calc(var(--gy) - 12px)}.cena{padding-left:calc(var(--gx) - 12px);padding-right:calc(var(--gy) - 12px)}}
+@media(min-width:1500px){body{zoom:1.12}}@media(min-width:1750px){body{zoom:1.24}}@media(min-width:2100px){body{zoom:1.45}}@media(min-width:2500px){body{zoom:1.7}}
